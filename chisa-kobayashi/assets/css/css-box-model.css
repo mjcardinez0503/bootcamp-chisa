@@ -1,0 +1,122 @@
+.color-name {
+    background-color: salmon;
+    height: 100px;
+    width: 100px;
+}
+
+.rgb {
+    background-color: rgb(250, 128, 114);
+    height: 150px;
+    width: 150px;
+}
+
+.rgba {
+    background-color: rgba(250, 128, 114, 0.5);
+    height: 200px;
+    width: 200px;
+}
+
+.hexcode {
+    background-color: #fa8072;
+    height: 250px;
+    width: 250px;
+}
+
+.one-margin {
+    border: 1px solid red;
+    margin: 20px;
+}
+
+.two-margin {
+    border: 1px solid blue;
+    margin: 10px 20px;
+}
+
+.three-margin {
+    border: 1px solid green;
+    margin: 20px 40px 60px;
+}
+
+.four-margin {
+    border: 1px solid salmon;
+    margin: 20px 40px 60px 80px;
+}
+
+.specific-margin{
+    border: 1px solid purple;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+.one-padding {
+    border: cyan 1px solid;
+    padding: 20px;
+}
+
+.two-padding {
+    border: 1px solid crimson;
+    padding: 10px 30px;
+}
+
+.three-padding {
+    border: 1px solid rebeccapurple;
+    padding: 20px 40px 60px;
+}
+
+.four-padding {
+    border: 1px solid firebrick;
+    padding: 10px 20px 30px 40px;
+}
+
+.individual-padding {
+    border: 1px solid darkorchid;
+    padding-right: 50px;
+    padding-bottom: 70px;
+    width: 300px;
+}
+
+.solid {
+    border-width: 5px;
+    border-color: blue;
+    border-style: solid;
+}
+
+.dotted {
+    border: 3px dotted crimson;
+}
+
+.dashed {
+    border: 2px dashed green;
+}
+
+.double {
+    border: 10px double pink;
+}
+
+.groove {
+    border: 10px groove purple;
+    margin-top: 5px;
+}
+
+.ridge {
+    border: 10px ridge saddlebrown;
+    margin-top: 5px;
+}
+
+.inset {
+    border: 10px inset dodgerblue;
+    margin-top: 5px;
+}
+
+.outset {
+    border: 10px outset goldenrod;
+    margin-top: 5px;
+}
+
+.individual-border {
+    border-top: 3px dashed coral;
+    border-right: 1px solid green;
+    border-bottom: 2px dotted blue;
+    border-left: 5px ridge red;
+    margin-top: 30px;
+}

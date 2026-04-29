@@ -1,0 +1,15 @@
+h1 {
+    float: left;
+}
+
+h2 {
+    float: right;
+}
+
+hr {
+    clear: both;
+}
+
+.clear-right {
+    clear: right;
+}

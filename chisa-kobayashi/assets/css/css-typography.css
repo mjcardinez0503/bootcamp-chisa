@@ -1,0 +1,101 @@
+.color-name {
+    color: salmon;
+    opacity: 0.3;
+}
+
+.rgb{
+    color: rgb(250, 128, 114);
+    opacity: 0.7;
+}
+
+.rgba {
+    color: rgba(250, 128, 114, 0.5);
+}
+
+.hexcode {
+    color: #fa8072;
+}
+
+.serif {
+    font-family: serif;
+}
+
+.sans-serif {
+    font-family: sans-serif;
+}
+
+.monospace {
+    font-family: monospace;
+}
+
+.fs-perc {
+    font-size: 300%;
+}
+
+.fs-em {
+    font-size: 5em;
+}
+
+.fs-px {
+    font-size: 100px;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.fw-900 {
+    font-weight: 900;
+}
+
+.fw-normal {
+    font-weight: 500;
+}
+
+.fw-light {
+    font-weight: lighter;
+}
+
+.fw-100 {
+    font-weight: 100;
+}
+
+.fst-normal {
+    font-style: normal;
+}
+
+.fst-italic {
+    font-style: italic;
+}
+
+.fst-oblique {
+    font-style: oblique;
+}
+
+.text-transform-uppercase {
+    text-transform: uppercase;
+}
+
+.text-transform-lowercase {
+    text-transform: lowercase;
+}
+
+.text-transform-capitalize {
+    text-transform: capitalize;
+}
+
+.overline {
+    text-decoration: overline;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+a {
+    text-decoration: none;
+}

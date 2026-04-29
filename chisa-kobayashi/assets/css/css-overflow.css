@@ -1,0 +1,31 @@
+.overflow {
+    width: 300px;
+    height: 500px;
+    border: 1px solid crimson;
+    overflow: scroll;
+    box-shadow: 10px 10px 15px 3px #fa8072;
+}
+
+.content-box {
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    border: 10px solid purple;
+    box-sizing: content-box;
+}
+
+.border-box {
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 10px solid salmon;
+}
+
+.text-align {
+    text-align: center;
+    border: 1px solid red;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}

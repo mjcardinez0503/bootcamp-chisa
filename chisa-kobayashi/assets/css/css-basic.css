@@ -1,0 +1,39 @@
+/* universal selector */
+* {
+    color: blue;
+}
+
+/* element selector */
+p {
+    color: green;
+    background-color: yellow;
+}
+
+h1.class-heading {
+    color: greenyellow;
+}
+
+h1 {
+    color: crimson;
+}
+
+.paragraph-class {
+    color: purple;
+}
+
+#top-heading {
+    background-color: pink;
+}
+
+ol {
+    background-color: salmon;
+}
+
+ul li {
+    color: brown;
+    background-color: yellow;
+}
+
+.nav-links li {
+    color: darkmagenta;
+}
